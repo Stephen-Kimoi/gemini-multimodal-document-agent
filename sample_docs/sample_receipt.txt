@@ -1,0 +1,41 @@
+================================================
+             CLOUD SERVICES RECEIPT
+================================================
+Vendor:     DigitalOcean LLC
+Address:    101 Avenue of the Americas, New York, NY 10013
+Website:    cloud.digitalocean.com
+
+------------------------------------------------
+Customer:   Steve Kimoi
+Account:    stephen.kimoi@nativelyai.com
+Receipt #:  DO-RCT-20260504-009871
+Date:       May 4, 2026
+------------------------------------------------
+
+ITEMS PURCHASED
+------------------------------------------------
+Droplet (Basic) — 2 vCPU / 4 GB RAM
+  Plan: s-2vcpu-4gb
+  Region: Amsterdam (AMS3)
+  Duration: April 1–30, 2026             $24.00
+
+Spaces Object Storage — 250 GB
+  Duration: April 1–30, 2026              $5.00
+
+Bandwidth Overage — 120 GB over limit
+  Rate: $0.01/GB                          $1.20
+------------------------------------------------
+
+Subtotal:                                $30.20
+Tax (0% — B2B exempt):                    $0.00
+------------------------------------------------
+TOTAL CHARGED:                           $30.20
+------------------------------------------------
+
+Payment Method: Visa ending in 4242
+Transaction ID: ch_3PkQRt2eZvKYlo2C0dHJv8mN
+Charge Date:    May 1, 2026
+
+Thank you for using DigitalOcean.
+Support: support.digitalocean.com
+================================================
