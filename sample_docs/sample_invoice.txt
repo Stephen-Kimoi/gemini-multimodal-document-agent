@@ -1,0 +1,30 @@
+INVOICE
+
+Acme Solutions Ltd.
+123 Business Park, Nairobi, Kenya
+acme@example.com | +254 700 000 000
+
+Bill To:
+TechCorp Inc.
+456 Innovation Drive, Nairobi, Kenya
+
+Invoice Number: INV-2026-0042
+Invoice Date: May 5, 2026
+Due Date: June 4, 2026
+Payment Terms: Net 30
+
+---
+
+Description                    Qty    Unit Price    Total
+-----------------------------------------------------------
+API Integration Services        1      $2,500.00    $2,500.00
+Cloud Infrastructure Setup      1      $1,200.00    $1,200.00
+Technical Consulting (10 hrs)  10        $150.00    $1,500.00
+
+---
+
+Subtotal:                                           $5,200.00
+Tax (16% VAT):                                        $832.00
+Total Due:                                          $6,032.00
+
+Payment Instructions: Bank transfer to Equity Bank, Account No. 1234567890
